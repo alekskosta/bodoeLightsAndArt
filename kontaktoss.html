@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bodø Lights And Arts - Program</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Revalia&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="/CSS/global.css" rel="stylesheet" />
+    <link href="/CSS/kontaktoss.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <p class="nav-title">
+          <a href="/index.html" class="links">Bodø // Lights & Art</a>
+        </p>
+        <ul class="nav-list" aria-label="navigation links">
+          <li><a href="program.html" class="links">Program</a></li>
+          <li><a href="billetter.html" class="links">Billetter</a></li>
+          <li>
+            <a href="kontaktoss.html" class="links active">Kontakt Oss</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="front-page-section">
+        <div class="contact-flex-container">
+          <div class="flex-item1">
+            <h2>Kontakt oss</h2>
+            <p class="contact-phone">Tlf: 0047 999 99 999</p>
+            <p>Epost: bodoelightart@lightart.com</p>
+          </div>
+
+          <div class="flex-item2">
+            <h2>Lurer du på noe?</h2>
+            <form
+              action="https://httpbin.org/get"
+              method="get"
+              class="contact-form"
+            >
+              <fieldset>
+                <legend>Kontakt</legend>
+                <div class="form-flex-container">
+                  <div class="flex-form">
+                    <label for="brukernavn" class="style">Navn:</label>
+                    <input
+                      type="text"
+                      name="brukernavn"
+                      placeholder="Navn"
+                      id="brukernavn"
+                      required
+                    />
+                  </div>
+                  <div class="flex-form">
+                    <label for="epost" class="style">Epost:</label>
+                    <input
+                      type="email"
+                      name="epost"
+                      placeholder="Epost"
+                      id="epost"
+                      required
+                    />
+                  </div>
+                  <div class="flex-form">
+                    <label for="text" class="style">Meld:</label>
+                    <textarea
+                      name="text"
+                      id="text"
+                      placeholder="Ditt spørsmål"
+                    ></textarea>
+                  </div>
+
+                  <div>
+                    <button type="submit" class="button">Send inn</button>
+                  </div>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="overlap-section sticky">
+        <div class="full-container">
+          <h2 class="faq-title">FAQ</h2>
+          <div class="faq-flex-container">
+            <div class="contact-faq-items">
+              <h3 class="pass-title">Hva er åpningstidene for festivalen?</h3>
+              <p class="italic">
+                Arrangementer har egne åpningstider, så sjekk programmet vårt
+                for detaljer!
+              </p>
+            </div>
+
+            <div class="contact-faq-items">
+              <h3 class="pass-title">
+                Vil det være mat og drikke tilgjengelig på festivalområdet?
+              </h3>
+              <p class="italic">
+                Ja, vi har et bredt utvalg av mat og drikke! Festivalområdet har
+                matboder med lokale delikatesser.
+              </p>
+            </div>
+
+            <div class="contact-faq-items">
+              <h3 class="pass-title">
+                Kan jeg ta med egen mat og drikke inn på festivalområdet?
+              </h3>
+              <p class="italic">
+                Det er ikke tillatt å ta med egen mat og drikke inn på
+                festivalområdet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-section-1">
+        <h2 class="footer-section-title">Hold deg oppdatert!</h2>
+        <p>
+          Vil du få nyheter fra oss først? <br />Registrer e-posten din her!
+        </p>
+        <form
+          action="https://httpbin.org/get"
+          method="get"
+          class="footer-section-form"
+        >
+          <input
+            class="footer-section-form"
+            aria-label="Enter you email to join our newsletter"
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+          <button
+            type="submit"
+            class="button"
+            aria-label="Subscribe to newsletter"
+          >
+            Meld deg på
+          </button>
+        </form>
+      </div>
+
+      <div class="footer-section-2">
+        <div class="footer-section-2-flexcontainer">
+          <div class="footer-section-nav">
+            <h2 class="footer-section-nav-title">
+              <a href="index.html" class="links footer-sub-title"
+                >Bodø // Lights & Arts</a
+              >
+            </h2>
+
+            <ul aria-label="footer navigation">
+              <li><a href="index.html" class="links">Hjem</a></li>
+              <li><a href="program.html" class="links">Program</a></li>
+              <li><a href="billetter.html" class="links">Billetter</a></li>
+              <li><a href="kontaktoss.html" class="links">Kontakt Oss</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section-address">
+            <h2 class="footer-sub-title">Bodø // Lights & Art</h2>
+            <p>Kunstnerplassen 12</p>
+            <p>8006 Bodø</p>
+            <p>Norge</p>
+          </div>
+
+          <div class="footer-section-socials">
+            <h2 class="footer-sub-title">Følg oss gjerne!</h2>
+            <p>
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                class="links"
+                aria-label="follow us on facebook"
+                >Facebook</a
+              >
+            </p>
+            <p>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                class="links"
+                aria-label="follow us on instagram"
+                >Instagram</a
+              >
+            </p>
+            <p>
+              <a
+                href="https://www.tiktok.com"
+                target="_blank"
+                class="links"
+                aria-label="follow us on tiktok"
+                >TikTok</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

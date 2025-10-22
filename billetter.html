@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bodø Lights And Arts - Program</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Revalia&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="/CSS/global.css" rel="stylesheet" />
+    <link href="/CSS/billetter.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <p class="nav-title">
+          <a href="/index.html" class="links">Bodø // Lights & Art</a>
+        </p>
+        <ul class="nav-list" aria-label="navigation links">
+          <li><a href="program.html" class="links">Program</a></li>
+          <li><a href="billetter.html" class="links active">Billetter</a></li>
+          <li><a href="kontaktoss.html" class="links">Kontakt Oss</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="front-page-section">
+        <div class="full-container">
+          <h2 class="price-title">Prisinformasjon</h2>
+          <div class="tickets-section-container">
+            <div class="price-box">
+              <h3 class="pass-title">Festivalpass</h3>
+              <p>
+                Opplev hele festivalen med vårt festivalpass som gir tilgang til
+                alle arrangementer gjennom hele uken.
+              </p>
+              <div class="card-bottom-flex">
+                <p class="pass-price">Pris: 1 800 NOK</p>
+                <a href="#" class="links small">Kjøp billetter her</a>
+              </div>
+            </div>
+
+            <div class="price-box">
+              <h3 class="pass-title">Dagspass</h3>
+              <p>
+                Kun tid til en dag? Dagspass gir deg adgang til alle aktiviteter
+                og konserter den dagen du velger.
+              </p>
+              <div class="card-bottom-flex">
+                <p class="pass-price">Pris: 450 NOK</p>
+                <a href="#" class="links small">Kjøp billetter her</a>
+              </div>
+            </div>
+
+            <div class="price-box">
+              <h3 class="pass-title">VIP-pass</h3>
+              <p>
+                Få en eksklusiv festivalopplevelse med vårt VIP-pass! Dette
+                inkluderer:
+              </p>
+              <div class="card-bottom-flex">
+                <p class="pass-price">Pris: 3 500 NOK</p>
+                <a href="#" class="links small">Kjøp billetter her</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="overlap-section sticky">
+        <div class="full-container">
+          <h2 class="price-title">Barn og familie</h2>
+          <div class="tickets-section-container">
+            <div class="price-box">
+              <h3 class="pass-title">Barn under 6 år:</h3>
+              <p>Gratis inngang i følge med voksen.</p>
+            </div>
+            <div class="price-box">
+              <h3 class="pass-title">Barn 6–15 år:</h3>
+              <ul>
+                <li class="pass-price">Festivalpass: 800 NOK</li>
+                <li class="pass-price">Dagspass: 200 NOK</li>
+              </ul>
+            </div>
+
+            <div class="price-box">
+              <h3 class="pass-title">Familiepakke:</h3>
+              <p>2 voksne og opptil 3 barn.</p>
+              <ul>
+                <li class="pass-price">Festivalpass: 4 200 NOK</li>
+                <li class="pass-price">Dagspass: 1 200 NOK</li>
+              </ul>
+              <a href="#" class="links small">Kjøp familiepass her</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="overlap-section sticky">
+        <div class="full-container">
+          <h2 class="price-title">Ofte stilte spørsmål</h2>
+          <div class="tickets-section-container">
+            <div class="price-box">
+              <h3 class="pass-title">Hvordan kan jeg betale for billetter?</h3>
+              <p class="italic">
+                Vi aksepterer de fleste betalingsmetoder, inkludert kort (Visa,
+                Mastercard), Vipps og PayPal.
+              </p>
+            </div>
+
+            <div class="price-box">
+              <h3 class="pass-title">Kan jeg få refusjon for billetter?</h3>
+              <p class="italic">
+                Vi tilbyr refusjon fram til én uke før festivalstart. Etter
+                dette refunderes billetter kun ved sykdom (krever
+                legeerklæring).
+              </p>
+            </div>
+
+            <div class="price-box">
+              <h3 class="pass-title">
+                Hva skjer hvis jeg mister billetten min?
+              </h3>
+              <p class="italic">
+                Ingen grunn til bekymring! Kontakt vår kundeservice med
+                kvitteringen din, så hjelper vi deg med en ny billett.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-section-1">
+        <h2 class="footer-section-title">Hold deg oppdatert!</h2>
+        <p>
+          Vil du få nyheter fra oss først? <br />Registrer e-posten din her!
+        </p>
+        <form
+          action="https://httpbin.org/get"
+          method="get"
+          class="footer-section-form"
+        >
+          <input
+            class="footer-section-form"
+            aria-label="Enter you email to join our newsletter"
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+          <button
+            type="submit"
+            class="button"
+            aria-label="Subscribe to newsletter"
+          >
+            Meld deg på
+          </button>
+        </form>
+      </div>
+
+      <div class="footer-section-2">
+        <div class="footer-section-2-flexcontainer">
+          <div class="footer-section-nav">
+            <h2 class="footer-section-nav-title">
+              <a href="index.html" class="links footer-sub-title"
+                >Bodø // Lights & Arts</a
+              >
+            </h2>
+
+            <ul aria-label="footer navigation">
+              <li><a href="index.html" class="links">Hjem</a></li>
+              <li><a href="program.html" class="links">Program</a></li>
+              <li><a href="billetter.html" class="links">Billetter</a></li>
+              <li><a href="kontaktoss.html" class="links">Kontakt Oss</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section-address">
+            <h2 class="footer-sub-title">Bodø // Lights & Art</h2>
+            <p>Kunstnerplassen 12</p>
+            <p>8006 Bodø</p>
+            <p>Norge</p>
+          </div>
+
+          <div class="footer-section-socials">
+            <h2 class="footer-sub-title">Følg oss gjerne!</h2>
+            <p>
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                class="links"
+                aria-label="follow us on facebook"
+                >Facebook</a
+              >
+            </p>
+            <p>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                class="links"
+                aria-label="follow us on instagram"
+                >Instagram</a
+              >
+            </p>
+            <p>
+              <a
+                href="https://www.tiktok.com"
+                target="_blank"
+                class="links"
+                aria-label="follow us on tiktok"
+                >TikTok</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

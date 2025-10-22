@@ -1,0 +1,221 @@
+/* Flex */
+.contact-flex-container,
+.form-flex-container,
+.flex-form,
+.flex-item1,
+.flex-item2,
+.full-container,
+.faq-flex-container,
+.contact-faq-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-container-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Width & Height 100%*/
+.contact-flex-container,
+.flex-item1,
+.flex-item2,
+.full-container,
+.faq-flex-container,
+.contact-faq-items {
+  width: 100%;
+  height: 100%;
+}
+
+/* Padding */
+.contact-flex-container,
+.flex-item1,
+.flex-item2,
+.full-container,
+.contact-faq-items {
+  padding: 40px;
+}
+
+.front-page-section,
+.overlap-section {
+  position: relative;
+  height: calc(100vh - 100px);
+  top: 100px;
+  z-index: 2;
+  background-color: #0d0d0d;
+}
+
+.sticky {
+  position: sticky;
+  margin-top: 100px;
+}
+
+/* Main */
+
+.contact-flex-container {
+  flex-direction: row;
+  gap: 20px;
+  box-shadow: #5cc8f2 0px 15px 60px;
+}
+
+.form-flex-container {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px;
+}
+.contact-phone {
+  color: #5cc8f2;
+}
+
+.flex-form {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.flex-item1 {
+  box-shadow: #5cc8f2 0px 15px 60px;
+  flex-direction: column;
+}
+
+.flex-item2 {
+  box-shadow: #5cc8f2 0px 15px 60px;
+  flex-direction: column;
+}
+
+.contact-form {
+  width: 100%;
+}
+
+.full-container {
+  flex-direction: column;
+}
+
+.faq-flex-container {
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 40px;
+  box-shadow: #5cc8f2 0px 15px 60px;
+  padding: 80px;
+}
+
+.contact-faq-items {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  box-shadow: #5cc8f2 0px 15px 60px;
+}
+
+.pass-title {
+  color: #5cc8f2;
+}
+.price-title {
+  text-decoration: underline;
+  letter-spacing: 2px;
+  color: #d363f2;
+}
+
+/* Responsiv Nettbrett */
+@media (max-width: 1024px) {
+  .contact-form {
+    width: 80%;
+  }
+
+  .contact-flex-container {
+    gap: 10px;
+    padding: 0;
+  }
+
+  .faq-flex-container {
+    gap: 20px;
+    padding: 0;
+  }
+
+  .contact-faq-items {
+    padding: 20px;
+  }
+}
+
+/* Responsiv Mobil */
+@media (max-width: 850px) {
+  .pass-title {
+    font-size: 1rem;
+  }
+
+  .front-page-section,
+  .overlap-section {
+    padding: 20px;
+  }
+
+  .contact-flex-container {
+    flex-direction: column;
+  }
+
+  .flex-item1 {
+    padding: 20px;
+  }
+
+  .flex-item2 {
+    padding: 20px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  .full-container {
+    padding: 0;
+  }
+
+  .faq-flex-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .price-box p {
+    font-size: 0.875rem;
+  }
+}
+
+/* Responsiv Mobil-small */
+@media (max-width: 326px) {
+  .faq-title {
+    font-size: 1rem;
+  }
+  .pass-title {
+    font-size: 0.9rem;
+  }
+
+  .price-box p {
+    font-size: 0.8rem;
+  }
+
+  .flex-item1 p {
+    font-size: 0.8rem;
+  }
+}
+
+/* Responsiv small-height */
+@media (max-height: 599px) {
+  .front-page-section,
+  .overlap-section {
+    position: static;
+    height: auto;
+    overflow-y: auto;
+    padding: 40px;
+  }
+  .sticky {
+    position: static;
+    margin: 0;
+    height: auto;
+  }
+
+  .contact-faq-items {
+    padding: 40px;
+    align-self: stretch;
+    height: auto;
+  }
+}
